@@ -1,0 +1,9 @@
+node_modules/
+*.db
+.env
+.DS_Store
+recruitment.db
+server.js
+admin.html
+package.json
+package-lock.json
